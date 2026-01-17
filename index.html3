@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Festival Calendar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .accordion {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .month {
+            background: #4CAF50;
+            color: white;
+            padding: 15px;
+            cursor: pointer;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        .content {
+            display: none;
+            background: white;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Festival Calendar (Flexbox & Accordion)</h1>
+
+<div class="accordion">
+
+    <div class="month" onclick="toggle(this)">January</div>
+    <div class="content">
+        <table>
+            <tr><th>Date</th><th>Festival</th></tr>
+            <tr><td>14</td><td>Makar Sankranti</td></tr>
+            <tr><td>26</td><td>Republic Day</td></tr>
+        </table>
+    </div>
+
+    <div class="month" onclick="toggle(this)">March</div>
+    <div class="content">
+        <table>
+            <tr><th>Date</th><th>Festival</th></tr>
+            <tr><td>8</td><td>Holi</td></tr>
+        </table>
+    </div>
+
+    <div class="month" onclick="toggle(this)">August</div>
+    <div class="content">
+        <table>
+            <tr><th>Date</th><th>Festival</th></tr>
+            <tr><td>15</td><td>Independence Day</td></tr>
+            <tr><td>19</td><td>Raksha Bandhan</td></tr>
+        </table>
+    </div>
+
+</div>
+
+<script>
+    function toggle(element) {
+        let content = element.nextElementSibling;
+        content.style.display =
+            content.style.display === "block" ? "none" : "block";
+    }
+</script>
+
+</body>
+</html>
